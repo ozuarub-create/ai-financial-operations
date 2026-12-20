@@ -1,0 +1,10 @@
+Supplier: Emirates Facility Solutions LLC
+Invoice Number: INV-0018
+Invoice Date: 2026-12-19
+Due Date: 2027-01-19
+Currency: AED
+TRN: 100000000003
+ITEM|Office paper and printer supplies|2|175|0|0|350
+Subtotal: 350
+Tax Total: 17.5
+Grand Total: 367.5

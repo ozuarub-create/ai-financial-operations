@@ -1,0 +1,602 @@
+[
+  {
+    "file": "invoice_001.txt",
+    "seeded_inconsistent_total": false,
+    "reference": {
+      "supplier": "Gulf Office Supplies LLC",
+      "invoice_number": "INV-0001",
+      "invoice_date": "2026-12-02",
+      "due_date": "2027-01-02",
+      "currency": "AED",
+      "trn": "100000000001",
+      "subtotal": "375",
+      "tax_total": "18.75",
+      "grand_total": "393.75"
+    }
+  },
+  {
+    "file": "invoice_002.txt",
+    "seeded_inconsistent_total": false,
+    "reference": {
+      "supplier": "Desert Tech Services LLC",
+      "invoice_number": "INV-0002",
+      "invoice_date": "2026-12-03",
+      "due_date": "2027-01-03",
+      "currency": "AED",
+      "trn": "100000000002",
+      "subtotal": "600",
+      "tax_total": "30.0",
+      "grand_total": "630.0"
+    }
+  },
+  {
+    "file": "invoice_003.txt",
+    "seeded_inconsistent_total": false,
+    "reference": {
+      "supplier": "Emirates Facility Solutions LLC",
+      "invoice_number": "INV-0003",
+      "invoice_date": "2026-12-04",
+      "due_date": "2027-01-04",
+      "currency": "AED",
+      "trn": "100000000003",
+      "subtotal": "350",
+      "tax_total": "17.5",
+      "grand_total": "367.5"
+    }
+  },
+  {
+    "file": "invoice_004.txt",
+    "seeded_inconsistent_total": false,
+    "reference": {
+      "supplier": "Gulf Office Supplies LLC",
+      "invoice_number": "INV-0004",
+      "invoice_date": "2026-12-05",
+      "due_date": "2027-01-05",
+      "currency": "AED",
+      "trn": "100000000001",
+      "subtotal": "590",
+      "tax_total": "29.5",
+      "grand_total": "619.5"
+    }
+  },
+  {
+    "file": "invoice_005.txt",
+    "seeded_inconsistent_total": false,
+    "reference": {
+      "supplier": "Desert Tech Services LLC",
+      "invoice_number": "INV-0005",
+      "invoice_date": "2026-12-06",
+      "due_date": "2027-01-06",
+      "currency": "AED",
+      "trn": "100000000002",
+      "subtotal": "400",
+      "tax_total": "20.0",
+      "grand_total": "420.0"
+    }
+  },
+  {
+    "file": "invoice_006.txt",
+    "seeded_inconsistent_total": false,
+    "reference": {
+      "supplier": "Emirates Facility Solutions LLC",
+      "invoice_number": "INV-0006",
+      "invoice_date": "2026-12-07",
+      "due_date": "2027-01-07",
+      "currency": "AED",
+      "trn": "100000000003",
+      "subtotal": "250",
+      "tax_total": "12.5",
+      "grand_total": "262.5"
+    }
+  },
+  {
+    "file": "invoice_007.txt",
+    "seeded_inconsistent_total": false,
+    "reference": {
+      "supplier": "Gulf Office Supplies LLC",
+      "invoice_number": "INV-0007",
+      "invoice_date": "2026-12-08",
+      "due_date": "2027-01-08",
+      "currency": "AED",
+      "trn": "100000000001",
+      "subtotal": "450",
+      "tax_total": "22.5",
+      "grand_total": "472.5"
+    }
+  },
+  {
+    "file": "invoice_008.txt",
+    "seeded_inconsistent_total": false,
+    "reference": {
+      "supplier": "Desert Tech Services LLC",
+      "invoice_number": "INV-0008",
+      "invoice_date": "2026-12-09",
+      "due_date": "2027-01-09",
+      "currency": "AED",
+      "trn": "100000000002",
+      "subtotal": "690",
+      "tax_total": "34.5",
+      "grand_total": "724.5"
+    }
+  },
+  {
+    "file": "invoice_009.txt",
+    "seeded_inconsistent_total": false,
+    "reference": {
+      "supplier": "Emirates Facility Solutions LLC",
+      "invoice_number": "INV-0009",
+      "invoice_date": "2026-12-10",
+      "due_date": "2027-01-10",
+      "currency": "AED",
+      "trn": "100000000003",
+      "subtotal": "400",
+      "tax_total": "20.0",
+      "grand_total": "420.0"
+    }
+  },
+  {
+    "file": "invoice_010.txt",
+    "seeded_inconsistent_total": true,
+    "reference": {
+      "supplier": "Gulf Office Supplies LLC",
+      "invoice_number": "INV-0010",
+      "invoice_date": "2026-12-11",
+      "due_date": "2027-01-11",
+      "currency": "AED",
+      "trn": "100000000001",
+      "subtotal": "300",
+      "tax_total": "15.0",
+      "grand_total": "320.0"
+    }
+  },
+  {
+    "file": "invoice_011.txt",
+    "seeded_inconsistent_total": false,
+    "reference": {
+      "supplier": "Desert Tech Services LLC",
+      "invoice_number": "INV-0011",
+      "invoice_date": "2026-12-12",
+      "due_date": "2027-01-12",
+      "currency": "AED",
+      "trn": "100000000002",
+      "subtotal": "500",
+      "tax_total": "25.0",
+      "grand_total": "525.0"
+    }
+  },
+  {
+    "file": "invoice_012.txt",
+    "seeded_inconsistent_total": false,
+    "reference": {
+      "supplier": "Emirates Facility Solutions LLC",
+      "invoice_number": "INV-0012",
+      "invoice_date": "2026-12-13",
+      "due_date": "2027-01-13",
+      "currency": "AED",
+      "trn": "100000000003",
+      "subtotal": "290",
+      "tax_total": "14.5",
+      "grand_total": "304.5"
+    }
+  },
+  {
+    "file": "invoice_013.txt",
+    "seeded_inconsistent_total": false,
+    "reference": {
+      "supplier": "Gulf Office Supplies LLC",
+      "invoice_number": "INV-0013",
+      "invoice_date": "2026-12-14",
+      "due_date": "2027-01-14",
+      "currency": "AED",
+      "trn": "100000000001",
+      "subtotal": "525",
+      "tax_total": "26.25",
+      "grand_total": "551.25"
+    }
+  },
+  {
+    "file": "invoice_014.txt",
+    "seeded_inconsistent_total": false,
+    "reference": {
+      "supplier": "Desert Tech Services LLC",
+      "invoice_number": "INV-0014",
+      "invoice_date": "2026-12-15",
+      "due_date": "2027-01-15",
+      "currency": "AED",
+      "trn": "100000000002",
+      "subtotal": "800",
+      "tax_total": "40.0",
+      "grand_total": "840.0"
+    }
+  },
+  {
+    "file": "invoice_015.txt",
+    "seeded_inconsistent_total": false,
+    "reference": {
+      "supplier": "Emirates Facility Solutions LLC",
+      "invoice_number": "INV-0015",
+      "invoice_date": "2026-12-16",
+      "due_date": "2027-01-16",
+      "currency": "AED",
+      "trn": "100000000003",
+      "subtotal": "200",
+      "tax_total": "10.0",
+      "grand_total": "210.0"
+    }
+  },
+  {
+    "file": "invoice_016.txt",
+    "seeded_inconsistent_total": false,
+    "reference": {
+      "supplier": "Gulf Office Supplies LLC",
+      "invoice_number": "INV-0016",
+      "invoice_date": "2026-12-17",
+      "due_date": "2027-01-17",
+      "currency": "AED",
+      "trn": "100000000001",
+      "subtotal": "365",
+      "tax_total": "18.25",
+      "grand_total": "383.25"
+    }
+  },
+  {
+    "file": "invoice_017.txt",
+    "seeded_inconsistent_total": false,
+    "reference": {
+      "supplier": "Desert Tech Services LLC",
+      "invoice_number": "INV-0017",
+      "invoice_date": "2026-12-18",
+      "due_date": "2027-01-18",
+      "currency": "AED",
+      "trn": "100000000002",
+      "subtotal": "600",
+      "tax_total": "30.0",
+      "grand_total": "630.0"
+    }
+  },
+  {
+    "file": "invoice_018.txt",
+    "seeded_inconsistent_total": false,
+    "reference": {
+      "supplier": "Emirates Facility Solutions LLC",
+      "invoice_number": "INV-0018",
+      "invoice_date": "2026-12-19",
+      "due_date": "2027-01-19",
+      "currency": "AED",
+      "trn": "100000000003",
+      "subtotal": "350",
+      "tax_total": "17.5",
+      "grand_total": "367.5"
+    }
+  },
+  {
+    "file": "invoice_019.txt",
+    "seeded_inconsistent_total": false,
+    "reference": {
+      "supplier": "Gulf Office Supplies LLC",
+      "invoice_number": "INV-0019",
+      "invoice_date": "2026-12-20",
+      "due_date": "2027-01-20",
+      "currency": "AED",
+      "trn": "100000000001",
+      "subtotal": "600",
+      "tax_total": "30.0",
+      "grand_total": "630.0"
+    }
+  },
+  {
+    "file": "invoice_020.txt",
+    "seeded_inconsistent_total": true,
+    "reference": {
+      "supplier": "Desert Tech Services LLC",
+      "invoice_number": "INV-0020",
+      "invoice_date": "2026-12-21",
+      "due_date": "2027-01-21",
+      "currency": "AED",
+      "trn": "100000000002",
+      "subtotal": "390",
+      "tax_total": "19.5",
+      "grand_total": "414.5"
+    }
+  },
+  {
+    "file": "invoice_021.txt",
+    "seeded_inconsistent_total": false,
+    "reference": {
+      "supplier": "Emirates Facility Solutions LLC",
+      "invoice_number": "INV-0021",
+      "invoice_date": "2026-12-22",
+      "due_date": "2027-01-22",
+      "currency": "AED",
+      "trn": "100000000003",
+      "subtotal": "250",
+      "tax_total": "12.5",
+      "grand_total": "262.5"
+    }
+  },
+  {
+    "file": "invoice_022.txt",
+    "seeded_inconsistent_total": false,
+    "reference": {
+      "supplier": "Gulf Office Supplies LLC",
+      "invoice_number": "INV-0022",
+      "invoice_date": "2026-12-23",
+      "due_date": "2027-01-23",
+      "currency": "AED",
+      "trn": "100000000001",
+      "subtotal": "450",
+      "tax_total": "22.5",
+      "grand_total": "472.5"
+    }
+  },
+  {
+    "file": "invoice_023.txt",
+    "seeded_inconsistent_total": false,
+    "reference": {
+      "supplier": "Desert Tech Services LLC",
+      "invoice_number": "INV-0023",
+      "invoice_date": "2026-12-24",
+      "due_date": "2027-01-24",
+      "currency": "AED",
+      "trn": "100000000002",
+      "subtotal": "700",
+      "tax_total": "35.0",
+      "grand_total": "735.0"
+    }
+  },
+  {
+    "file": "invoice_024.txt",
+    "seeded_inconsistent_total": false,
+    "reference": {
+      "supplier": "Emirates Facility Solutions LLC",
+      "invoice_number": "INV-0024",
+      "invoice_date": "2026-12-25",
+      "due_date": "2027-01-25",
+      "currency": "AED",
+      "trn": "100000000003",
+      "subtotal": "390",
+      "tax_total": "19.5",
+      "grand_total": "409.5"
+    }
+  },
+  {
+    "file": "invoice_025.txt",
+    "seeded_inconsistent_total": false,
+    "reference": {
+      "supplier": "Gulf Office Supplies LLC",
+      "invoice_number": "INV-0025",
+      "invoice_date": "2026-12-26",
+      "due_date": "2027-01-26",
+      "currency": "AED",
+      "trn": "100000000001",
+      "subtotal": "300",
+      "tax_total": "15.0",
+      "grand_total": "315.0"
+    }
+  },
+  {
+    "file": "invoice_026.txt",
+    "seeded_inconsistent_total": false,
+    "reference": {
+      "supplier": "Desert Tech Services LLC",
+      "invoice_number": "INV-0026",
+      "invoice_date": "2026-12-27",
+      "due_date": "2027-01-27",
+      "currency": "AED",
+      "trn": "100000000002",
+      "subtotal": "500",
+      "tax_total": "25.0",
+      "grand_total": "525.0"
+    }
+  },
+  {
+    "file": "invoice_027.txt",
+    "seeded_inconsistent_total": false,
+    "reference": {
+      "supplier": "Emirates Facility Solutions LLC",
+      "invoice_number": "INV-0027",
+      "invoice_date": "2026-12-28",
+      "due_date": "2027-01-28",
+      "currency": "AED",
+      "trn": "100000000003",
+      "subtotal": "300",
+      "tax_total": "15.0",
+      "grand_total": "315.0"
+    }
+  },
+  {
+    "file": "invoice_028.txt",
+    "seeded_inconsistent_total": false,
+    "reference": {
+      "supplier": "Gulf Office Supplies LLC",
+      "invoice_number": "INV-0028",
+      "invoice_date": "2026-12-01",
+      "due_date": "2027-01-01",
+      "currency": "AED",
+      "trn": "100000000001",
+      "subtotal": "515",
+      "tax_total": "25.75",
+      "grand_total": "540.75"
+    }
+  },
+  {
+    "file": "invoice_029.txt",
+    "seeded_inconsistent_total": false,
+    "reference": {
+      "supplier": "Desert Tech Services LLC",
+      "invoice_number": "INV-0029",
+      "invoice_date": "2026-12-02",
+      "due_date": "2027-01-02",
+      "currency": "AED",
+      "trn": "100000000002",
+      "subtotal": "800",
+      "tax_total": "40.0",
+      "grand_total": "840.0"
+    }
+  },
+  {
+    "file": "invoice_030.txt",
+    "seeded_inconsistent_total": true,
+    "reference": {
+      "supplier": "Emirates Facility Solutions LLC",
+      "invoice_number": "INV-0030",
+      "invoice_date": "2026-12-03",
+      "due_date": "2027-01-03",
+      "currency": "AED",
+      "trn": "100000000003",
+      "subtotal": "200",
+      "tax_total": "10.0",
+      "grand_total": "215.0"
+    }
+  },
+  {
+    "file": "invoice_031.txt",
+    "seeded_inconsistent_total": false,
+    "reference": {
+      "supplier": "Gulf Office Supplies LLC",
+      "invoice_number": "INV-0031",
+      "invoice_date": "2026-12-04",
+      "due_date": "2027-01-04",
+      "currency": "AED",
+      "trn": "100000000001",
+      "subtotal": "375",
+      "tax_total": "18.75",
+      "grand_total": "393.75"
+    }
+  },
+  {
+    "file": "invoice_032.txt",
+    "seeded_inconsistent_total": false,
+    "reference": {
+      "supplier": "Desert Tech Services LLC",
+      "invoice_number": "INV-0032",
+      "invoice_date": "2026-12-05",
+      "due_date": "2027-01-05",
+      "currency": "AED",
+      "trn": "100000000002",
+      "subtotal": "590",
+      "tax_total": "29.5",
+      "grand_total": "619.5"
+    }
+  },
+  {
+    "file": "invoice_033.txt",
+    "seeded_inconsistent_total": false,
+    "reference": {
+      "supplier": "Emirates Facility Solutions LLC",
+      "invoice_number": "INV-0033",
+      "invoice_date": "2026-12-06",
+      "due_date": "2027-01-06",
+      "currency": "AED",
+      "trn": "100000000003",
+      "subtotal": "350",
+      "tax_total": "17.5",
+      "grand_total": "367.5"
+    }
+  },
+  {
+    "file": "invoice_034.txt",
+    "seeded_inconsistent_total": false,
+    "reference": {
+      "supplier": "Gulf Office Supplies LLC",
+      "invoice_number": "INV-0034",
+      "invoice_date": "2026-12-07",
+      "due_date": "2027-01-07",
+      "currency": "AED",
+      "trn": "100000000001",
+      "subtotal": "600",
+      "tax_total": "30.0",
+      "grand_total": "630.0"
+    }
+  },
+  {
+    "file": "invoice_035.txt",
+    "seeded_inconsistent_total": false,
+    "reference": {
+      "supplier": "Desert Tech Services LLC",
+      "invoice_number": "INV-0035",
+      "invoice_date": "2026-12-08",
+      "due_date": "2027-01-08",
+      "currency": "AED",
+      "trn": "100000000002",
+      "subtotal": "400",
+      "tax_total": "20.0",
+      "grand_total": "420.0"
+    }
+  },
+  {
+    "file": "invoice_036.txt",
+    "seeded_inconsistent_total": false,
+    "reference": {
+      "supplier": "Emirates Facility Solutions LLC",
+      "invoice_number": "INV-0036",
+      "invoice_date": "2026-12-09",
+      "due_date": "2027-01-09",
+      "currency": "AED",
+      "trn": "100000000003",
+      "subtotal": "240",
+      "tax_total": "12.0",
+      "grand_total": "252.0"
+    }
+  },
+  {
+    "file": "invoice_037.txt",
+    "seeded_inconsistent_total": false,
+    "reference": {
+      "supplier": "Gulf Office Supplies LLC",
+      "invoice_number": "INV-0037",
+      "invoice_date": "2026-12-10",
+      "due_date": "2027-01-10",
+      "currency": "AED",
+      "trn": "100000000001",
+      "subtotal": "450",
+      "tax_total": "22.5",
+      "grand_total": "472.5"
+    }
+  },
+  {
+    "file": "invoice_038.txt",
+    "seeded_inconsistent_total": false,
+    "reference": {
+      "supplier": "Desert Tech Services LLC",
+      "invoice_number": "INV-0038",
+      "invoice_date": "2026-12-11",
+      "due_date": "2027-01-11",
+      "currency": "AED",
+      "trn": "100000000002",
+      "subtotal": "700",
+      "tax_total": "35.0",
+      "grand_total": "735.0"
+    }
+  },
+  {
+    "file": "invoice_039.txt",
+    "seeded_inconsistent_total": false,
+    "reference": {
+      "supplier": "Emirates Facility Solutions LLC",
+      "invoice_number": "INV-0039",
+      "invoice_date": "2026-12-12",
+      "due_date": "2027-01-12",
+      "currency": "AED",
+      "trn": "100000000003",
+      "subtotal": "400",
+      "tax_total": "20.0",
+      "grand_total": "420.0"
+    }
+  },
+  {
+    "file": "invoice_040.txt",
+    "seeded_inconsistent_total": false,
+    "reference": {
+      "supplier": "Gulf Office Supplies LLC",
+      "invoice_number": "INV-0001",
+      "invoice_date": "2026-12-13",
+      "due_date": "2027-01-13",
+      "currency": "AED",
+      "trn": "100000000001",
+      "subtotal": "375",
+      "tax_total": "18.75",
+      "grand_total": "393.75"
+    }
+  }
+]

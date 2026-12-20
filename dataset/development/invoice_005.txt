@@ -1,0 +1,10 @@
+Supplier: Desert Tech Services LLC
+Invoice Number: INV-0005
+Invoice Date: 2026-12-06
+Due Date: 2027-01-06
+Currency: AED
+TRN: 100000000002
+ITEM|Office paper and printer supplies|4|100|0|0|400
+Subtotal: 400
+Tax Total: 20.0
+Grand Total: 420.0

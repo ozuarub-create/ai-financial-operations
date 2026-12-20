@@ -1,0 +1,10 @@
+Supplier: Gulf Office Supplies LLC
+Invoice Number: INV-0010
+Invoice Date: 2026-12-11
+Due Date: 2027-01-11
+Currency: AED
+TRN: 100000000001
+ITEM|Office paper and printer supplies|3|100|0|0|300
+Subtotal: 300
+Tax Total: 15.0
+Grand Total: 320.0

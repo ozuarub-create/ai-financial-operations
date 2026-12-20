@@ -1,0 +1,8 @@
+app/                      Core ingestion, extraction, validation, mapping, duplicate detection and API
+dataset/development/      40 labeled synthetic invoices
+dataset/held_out/         10 reserved labeled invoices
+docs/                     Evaluation and demo documentation
+tests/                    Automated tests
+demo_week1.py             End-to-end demonstration
+requirements.txt          Python dependencies
+README.md                 Setup and operating instructions
