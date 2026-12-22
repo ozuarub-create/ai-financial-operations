@@ -1,0 +1,768 @@
+[
+  {
+    "transaction_id": "BTX001",
+    "case": "exact",
+    "ledger_entry_ids": [
+      "LE001"
+    ]
+  },
+  {
+    "transaction_id": "BTX002",
+    "case": "exact",
+    "ledger_entry_ids": [
+      "LE002"
+    ]
+  },
+  {
+    "transaction_id": "BTX003",
+    "case": "exact",
+    "ledger_entry_ids": [
+      "LE003"
+    ]
+  },
+  {
+    "transaction_id": "BTX004",
+    "case": "exact",
+    "ledger_entry_ids": [
+      "LE004"
+    ]
+  },
+  {
+    "transaction_id": "BTX005",
+    "case": "exact",
+    "ledger_entry_ids": [
+      "LE005"
+    ]
+  },
+  {
+    "transaction_id": "BTX006",
+    "case": "exact",
+    "ledger_entry_ids": [
+      "LE006"
+    ]
+  },
+  {
+    "transaction_id": "BTX007",
+    "case": "exact",
+    "ledger_entry_ids": [
+      "LE007"
+    ]
+  },
+  {
+    "transaction_id": "BTX008",
+    "case": "exact",
+    "ledger_entry_ids": [
+      "LE008"
+    ]
+  },
+  {
+    "transaction_id": "BTX009",
+    "case": "exact",
+    "ledger_entry_ids": [
+      "LE009"
+    ]
+  },
+  {
+    "transaction_id": "BTX010",
+    "case": "exact",
+    "ledger_entry_ids": [
+      "LE010"
+    ]
+  },
+  {
+    "transaction_id": "BTX011",
+    "case": "exact",
+    "ledger_entry_ids": [
+      "LE011"
+    ]
+  },
+  {
+    "transaction_id": "BTX012",
+    "case": "exact",
+    "ledger_entry_ids": [
+      "LE012"
+    ]
+  },
+  {
+    "transaction_id": "BTX013",
+    "case": "exact",
+    "ledger_entry_ids": [
+      "LE013"
+    ]
+  },
+  {
+    "transaction_id": "BTX014",
+    "case": "exact",
+    "ledger_entry_ids": [
+      "LE014"
+    ]
+  },
+  {
+    "transaction_id": "BTX015",
+    "case": "exact",
+    "ledger_entry_ids": [
+      "LE015"
+    ]
+  },
+  {
+    "transaction_id": "BTX016",
+    "case": "exact",
+    "ledger_entry_ids": [
+      "LE016"
+    ]
+  },
+  {
+    "transaction_id": "BTX017",
+    "case": "exact",
+    "ledger_entry_ids": [
+      "LE017"
+    ]
+  },
+  {
+    "transaction_id": "BTX018",
+    "case": "exact",
+    "ledger_entry_ids": [
+      "LE018"
+    ]
+  },
+  {
+    "transaction_id": "BTX019",
+    "case": "exact",
+    "ledger_entry_ids": [
+      "LE019"
+    ]
+  },
+  {
+    "transaction_id": "BTX020",
+    "case": "exact",
+    "ledger_entry_ids": [
+      "LE020"
+    ]
+  },
+  {
+    "transaction_id": "BTX021",
+    "case": "exact",
+    "ledger_entry_ids": [
+      "LE021"
+    ]
+  },
+  {
+    "transaction_id": "BTX022",
+    "case": "exact",
+    "ledger_entry_ids": [
+      "LE022"
+    ]
+  },
+  {
+    "transaction_id": "BTX023",
+    "case": "exact",
+    "ledger_entry_ids": [
+      "LE023"
+    ]
+  },
+  {
+    "transaction_id": "BTX024",
+    "case": "exact",
+    "ledger_entry_ids": [
+      "LE024"
+    ]
+  },
+  {
+    "transaction_id": "BTX025",
+    "case": "exact",
+    "ledger_entry_ids": [
+      "LE025"
+    ]
+  },
+  {
+    "transaction_id": "BTX026",
+    "case": "exact",
+    "ledger_entry_ids": [
+      "LE026"
+    ]
+  },
+  {
+    "transaction_id": "BTX027",
+    "case": "exact",
+    "ledger_entry_ids": [
+      "LE027"
+    ]
+  },
+  {
+    "transaction_id": "BTX028",
+    "case": "exact",
+    "ledger_entry_ids": [
+      "LE028"
+    ]
+  },
+  {
+    "transaction_id": "BTX029",
+    "case": "exact",
+    "ledger_entry_ids": [
+      "LE029"
+    ]
+  },
+  {
+    "transaction_id": "BTX030",
+    "case": "exact",
+    "ledger_entry_ids": [
+      "LE030"
+    ]
+  },
+  {
+    "transaction_id": "BTX031",
+    "case": "exact",
+    "ledger_entry_ids": [
+      "LE031"
+    ]
+  },
+  {
+    "transaction_id": "BTX032",
+    "case": "exact",
+    "ledger_entry_ids": [
+      "LE032"
+    ]
+  },
+  {
+    "transaction_id": "BTX033",
+    "case": "exact",
+    "ledger_entry_ids": [
+      "LE033"
+    ]
+  },
+  {
+    "transaction_id": "BTX034",
+    "case": "exact",
+    "ledger_entry_ids": [
+      "LE034"
+    ]
+  },
+  {
+    "transaction_id": "BTX035",
+    "case": "exact",
+    "ledger_entry_ids": [
+      "LE035"
+    ]
+  },
+  {
+    "transaction_id": "BTX036",
+    "case": "exact",
+    "ledger_entry_ids": [
+      "LE036"
+    ]
+  },
+  {
+    "transaction_id": "BTX037",
+    "case": "exact",
+    "ledger_entry_ids": [
+      "LE037"
+    ]
+  },
+  {
+    "transaction_id": "BTX038",
+    "case": "exact",
+    "ledger_entry_ids": [
+      "LE038"
+    ]
+  },
+  {
+    "transaction_id": "BTX039",
+    "case": "exact",
+    "ledger_entry_ids": [
+      "LE039"
+    ]
+  },
+  {
+    "transaction_id": "BTX040",
+    "case": "exact",
+    "ledger_entry_ids": [
+      "LE040"
+    ]
+  },
+  {
+    "transaction_id": "BTX041",
+    "case": "exact",
+    "ledger_entry_ids": [
+      "LE041"
+    ]
+  },
+  {
+    "transaction_id": "BTX042",
+    "case": "exact",
+    "ledger_entry_ids": [
+      "LE042"
+    ]
+  },
+  {
+    "transaction_id": "BTX043",
+    "case": "exact",
+    "ledger_entry_ids": [
+      "LE043"
+    ]
+  },
+  {
+    "transaction_id": "BTX044",
+    "case": "exact",
+    "ledger_entry_ids": [
+      "LE044"
+    ]
+  },
+  {
+    "transaction_id": "BTX045",
+    "case": "exact",
+    "ledger_entry_ids": [
+      "LE045"
+    ]
+  },
+  {
+    "transaction_id": "BTX046",
+    "case": "exact",
+    "ledger_entry_ids": [
+      "LE046"
+    ]
+  },
+  {
+    "transaction_id": "BTX047",
+    "case": "exact",
+    "ledger_entry_ids": [
+      "LE047"
+    ]
+  },
+  {
+    "transaction_id": "BTX048",
+    "case": "exact",
+    "ledger_entry_ids": [
+      "LE048"
+    ]
+  },
+  {
+    "transaction_id": "BTX049",
+    "case": "exact",
+    "ledger_entry_ids": [
+      "LE049"
+    ]
+  },
+  {
+    "transaction_id": "BTX050",
+    "case": "exact",
+    "ledger_entry_ids": [
+      "LE050"
+    ]
+  },
+  {
+    "transaction_id": "BTX051",
+    "case": "exact",
+    "ledger_entry_ids": [
+      "LE051"
+    ]
+  },
+  {
+    "transaction_id": "BTX052",
+    "case": "exact",
+    "ledger_entry_ids": [
+      "LE052"
+    ]
+  },
+  {
+    "transaction_id": "BTX053",
+    "case": "exact",
+    "ledger_entry_ids": [
+      "LE053"
+    ]
+  },
+  {
+    "transaction_id": "BTX054",
+    "case": "exact",
+    "ledger_entry_ids": [
+      "LE054"
+    ]
+  },
+  {
+    "transaction_id": "BTX055",
+    "case": "exact",
+    "ledger_entry_ids": [
+      "LE055"
+    ]
+  },
+  {
+    "transaction_id": "BTX056",
+    "case": "exact",
+    "ledger_entry_ids": [
+      "LE056"
+    ]
+  },
+  {
+    "transaction_id": "BTX057",
+    "case": "exact",
+    "ledger_entry_ids": [
+      "LE057"
+    ]
+  },
+  {
+    "transaction_id": "BTX058",
+    "case": "exact",
+    "ledger_entry_ids": [
+      "LE058"
+    ]
+  },
+  {
+    "transaction_id": "BTX059",
+    "case": "exact",
+    "ledger_entry_ids": [
+      "LE059"
+    ]
+  },
+  {
+    "transaction_id": "BTX060",
+    "case": "exact",
+    "ledger_entry_ids": [
+      "LE060"
+    ]
+  },
+  {
+    "transaction_id": "BTX061",
+    "case": "exact",
+    "ledger_entry_ids": [
+      "LE061"
+    ]
+  },
+  {
+    "transaction_id": "BTX062",
+    "case": "exact",
+    "ledger_entry_ids": [
+      "LE062"
+    ]
+  },
+  {
+    "transaction_id": "BTX063",
+    "case": "exact",
+    "ledger_entry_ids": [
+      "LE063"
+    ]
+  },
+  {
+    "transaction_id": "BTX064",
+    "case": "exact",
+    "ledger_entry_ids": [
+      "LE064"
+    ]
+  },
+  {
+    "transaction_id": "BTX065",
+    "case": "exact",
+    "ledger_entry_ids": [
+      "LE065"
+    ]
+  },
+  {
+    "transaction_id": "BTX066",
+    "case": "exact",
+    "ledger_entry_ids": [
+      "LE066"
+    ]
+  },
+  {
+    "transaction_id": "BTX067",
+    "case": "exact",
+    "ledger_entry_ids": [
+      "LE067"
+    ]
+  },
+  {
+    "transaction_id": "BTX068",
+    "case": "exact",
+    "ledger_entry_ids": [
+      "LE068"
+    ]
+  },
+  {
+    "transaction_id": "BTX069",
+    "case": "exact",
+    "ledger_entry_ids": [
+      "LE069"
+    ]
+  },
+  {
+    "transaction_id": "BTX070",
+    "case": "exact",
+    "ledger_entry_ids": [
+      "LE070"
+    ]
+  },
+  {
+    "transaction_id": "BTX071",
+    "case": "tolerance",
+    "ledger_entry_ids": [
+      "LE071"
+    ]
+  },
+  {
+    "transaction_id": "BTX072",
+    "case": "tolerance",
+    "ledger_entry_ids": [
+      "LE072"
+    ]
+  },
+  {
+    "transaction_id": "BTX073",
+    "case": "tolerance",
+    "ledger_entry_ids": [
+      "LE073"
+    ]
+  },
+  {
+    "transaction_id": "BTX074",
+    "case": "tolerance",
+    "ledger_entry_ids": [
+      "LE074"
+    ]
+  },
+  {
+    "transaction_id": "BTX075",
+    "case": "tolerance",
+    "ledger_entry_ids": [
+      "LE075"
+    ]
+  },
+  {
+    "transaction_id": "BTX076",
+    "case": "tolerance",
+    "ledger_entry_ids": [
+      "LE076"
+    ]
+  },
+  {
+    "transaction_id": "BTX077",
+    "case": "tolerance",
+    "ledger_entry_ids": [
+      "LE077"
+    ]
+  },
+  {
+    "transaction_id": "BTX078",
+    "case": "tolerance",
+    "ledger_entry_ids": [
+      "LE078"
+    ]
+  },
+  {
+    "transaction_id": "BTX079",
+    "case": "tolerance",
+    "ledger_entry_ids": [
+      "LE079"
+    ]
+  },
+  {
+    "transaction_id": "BTX080",
+    "case": "tolerance",
+    "ledger_entry_ids": [
+      "LE080"
+    ]
+  },
+  {
+    "transaction_id": "BTX081",
+    "case": "tolerance",
+    "ledger_entry_ids": [
+      "LE081"
+    ]
+  },
+  {
+    "transaction_id": "BTX082",
+    "case": "tolerance",
+    "ledger_entry_ids": [
+      "LE082"
+    ]
+  },
+  {
+    "transaction_id": "BTX083",
+    "case": "tolerance",
+    "ledger_entry_ids": [
+      "LE083"
+    ]
+  },
+  {
+    "transaction_id": "BTX084",
+    "case": "tolerance",
+    "ledger_entry_ids": [
+      "LE084"
+    ]
+  },
+  {
+    "transaction_id": "BTX085",
+    "case": "tolerance",
+    "ledger_entry_ids": [
+      "LE085"
+    ]
+  },
+  {
+    "transaction_id": "BTX086",
+    "case": "split",
+    "ledger_entry_ids": [
+      "LE086",
+      "LE087"
+    ]
+  },
+  {
+    "transaction_id": "BTX087",
+    "case": "split",
+    "ledger_entry_ids": [
+      "LE088",
+      "LE089"
+    ]
+  },
+  {
+    "transaction_id": "BTX088",
+    "case": "split",
+    "ledger_entry_ids": [
+      "LE090",
+      "LE091"
+    ]
+  },
+  {
+    "transaction_id": "BTX089",
+    "case": "split",
+    "ledger_entry_ids": [
+      "LE092",
+      "LE093"
+    ]
+  },
+  {
+    "transaction_id": "BTX090",
+    "case": "split",
+    "ledger_entry_ids": [
+      "LE094",
+      "LE095"
+    ]
+  },
+  {
+    "transaction_id": "BTX091",
+    "case": "split",
+    "ledger_entry_ids": [
+      "LE096",
+      "LE097"
+    ]
+  },
+  {
+    "transaction_id": "BTX092",
+    "case": "split",
+    "ledger_entry_ids": [
+      "LE098",
+      "LE099"
+    ]
+  },
+  {
+    "transaction_id": "BTX093",
+    "case": "split",
+    "ledger_entry_ids": [
+      "LE100",
+      "LE101"
+    ]
+  },
+  {
+    "transaction_id": "BTX094",
+    "case": "unmatched",
+    "ledger_entry_ids": []
+  },
+  {
+    "transaction_id": "BTX095",
+    "case": "unmatched",
+    "ledger_entry_ids": []
+  },
+  {
+    "transaction_id": "BTX096",
+    "case": "unmatched",
+    "ledger_entry_ids": []
+  },
+  {
+    "transaction_id": "BTX097",
+    "case": "unmatched",
+    "ledger_entry_ids": []
+  },
+  {
+    "transaction_id": "BTX098",
+    "case": "ambiguous",
+    "ledger_entry_ids": [
+      "LE102",
+      "LE103"
+    ]
+  },
+  {
+    "transaction_id": "BTX099",
+    "case": "ambiguous",
+    "ledger_entry_ids": [
+      "LE104",
+      "LE105"
+    ]
+  },
+  {
+    "transaction_id": "BTX100",
+    "case": "ambiguous",
+    "ledger_entry_ids": [
+      "LE106",
+      "LE107"
+    ]
+  },
+  {
+    "transaction_id": "BTX101",
+    "case": "ambiguous",
+    "ledger_entry_ids": [
+      "LE108",
+      "LE109"
+    ]
+  },
+  {
+    "transaction_id": "BTX102",
+    "case": "cross_currency_blocked",
+    "ledger_entry_ids": []
+  },
+  {
+    "transaction_id": "BTX103",
+    "case": "cross_currency_blocked",
+    "ledger_entry_ids": []
+  },
+  {
+    "transaction_id": "BTX104",
+    "case": "cross_currency_blocked",
+    "ledger_entry_ids": []
+  },
+  {
+    "transaction_id": "BTX105",
+    "case": "cross_currency_blocked",
+    "ledger_entry_ids": []
+  },
+  {
+    "transaction_id": "BTX106",
+    "case": "exact",
+    "ledger_entry_ids": [
+      "LE114"
+    ]
+  },
+  {
+    "transaction_id": "BTX107",
+    "case": "exact",
+    "ledger_entry_ids": [
+      "LE115"
+    ]
+  },
+  {
+    "transaction_id": "BTX108",
+    "case": "exact",
+    "ledger_entry_ids": [
+      "LE116"
+    ]
+  },
+  {
+    "transaction_id": "BTX109",
+    "case": "exact",
+    "ledger_entry_ids": [
+      "LE117"
+    ]
+  },
+  {
+    "transaction_id": "BTX110",
+    "case": "exact",
+    "ledger_entry_ids": [
+      "LE118"
+    ]
+  }
+]

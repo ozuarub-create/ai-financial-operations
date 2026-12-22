@@ -1,0 +1,10 @@
+{
+  "transactions": 110,
+  "high_confidence_suggestions": 75,
+  "high_confidence_correct": 75,
+  "high_confidence_precision": 1.0,
+  "match_coverage": 0.9273,
+  "ambiguous_or_review": 12,
+  "deterministic_exact_tolerance_accuracy": 1.0,
+  "cross_currency_without_fx": 0
+}
